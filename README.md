@@ -26,7 +26,7 @@ git clone https://github.com/Mehrdad568/Time-Unit-Converter.git
 ```
 ### 2. Navigate into the project directory
 ```
-cd time-unit-converter
+cd Time-Unit-Converter
 ```
 ### 3. Run the application
 ```
